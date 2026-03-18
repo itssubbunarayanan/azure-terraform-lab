@@ -1,0 +1,17 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfvars
+*.tfstate.backup
+*.tfplan
+.terraform.lock.hcl
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# SSH keys (never commit)
+*.pem
+id_rsa
+id_rsa.pub
